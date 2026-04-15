@@ -1,0 +1,83 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "Modern Foundation & Structural Engineering",
+      "category": "Industrial",
+      "description": "Comprehensive structural groundwork and heavy-duty foundation systems for large-scale infrastructure.",
+      "longDescription": "This project showcases our expertise in complex foundation work. From deep excavation to reinforced concrete pouring and structural steel integration, we ensure every building has a rock-solid start. Our techniques comply with the highest safety and load-bearing standards.",
+      "thumbnail": "/assets/projects/IMG-20260407-WA0230.jpg",
+      "images": [
+        "/assets/projects/IMG-20260407-WA0230.jpg",
+        "/assets/projects/IMG-20260407-WA0231.jpg",
+        "/assets/projects/IMG-20260407-WA0232.jpg",
+        "/assets/projects/IMG-20260407-WA0233.jpg",
+        "/assets/projects/IMG-20260407-WA0234.jpg",
+        "/assets/projects/IMG-20260407-WA0235.jpg"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Luxury Multi-Storey Residential",
+      "category": "Residential",
+      "description": "High-end residential construction featuring modern architectural design and premium finishing.",
+      "longDescription": "A flagship residential project demonstrating our ability to deliver luxury living spaces. We manage everything from the brickwork and roofing to the intricate interior plastering and plumbing systems. Each home is built with attention to detail and energy efficiency in mind.",
+      "thumbnail": "/assets/projects/IMG-20260407-WA0260.jpg",
+      "images": [
+        "/assets/projects/IMG-20260407-WA0260.jpg",
+        "/assets/projects/IMG-20260407-WA0261.jpg",
+        "/assets/projects/IMG-20260407-WA0262.jpg",
+        "/assets/projects/IMG-20260407-WA0263.jpg",
+        "/assets/projects/IMG-20260407-WA0264.jpg",
+        "/assets/projects/IMG-20260407-WA0265.jpg"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Commercial Infrastructure Development",
+      "category": "Commercial",
+      "description": "Large-scale commercial building construction, including office spaces and retail hubs.",
+      "longDescription": "This commercial development project involved massive structural engineering and integrated utility systems. We specialize in fast-paced commercial builds that don't compromise on quality, ensuring all regulatory and environmental standards are exceeded.",
+      "thumbnail": "/assets/projects/IMG-20260407-WA0300.jpg",
+      "images": [
+        "/assets/projects/IMG-20260407-WA0300.jpg",
+        "/assets/projects/IMG-20260407-WA0301.jpg",
+        "/assets/projects/IMG-20260407-WA0302.jpg",
+        "/assets/projects/IMG-20260407-WA0303.jpg",
+        "/assets/projects/IMG-20260407-WA0304.jpg",
+        "/assets/projects/IMG-20260407-WA0305.jpg"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Institutional & Specialized Facilities",
+      "category": "Institutional",
+      "description": "Specialized construction for hospitals and public institutions with high technical requirements.",
+      "longDescription": "Building for institutions like hospitals requires specialized knowledge of medical-grade systems, heavy equipment reinforcement, and complex HVAC needs. Our team is experienced in delivering high-spec facilities that serve the public interest.",
+      "thumbnail": "/assets/projects/IMG-20260407-WA0350.jpg",
+      "images": [
+        "/assets/projects/IMG-20260407-WA0350.jpg",
+        "/assets/projects/IMG-20260407-WA0351.jpg",
+        "/assets/projects/IMG-20260407-WA0352.jpg",
+        "/assets/projects/IMG-20260407-WA0353.jpg",
+        "/assets/projects/IMG-20260407-WA0354.jpg",
+        "/assets/projects/IMG-20260407-WA0355.jpg"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Elite Interior Finishing",
+      "category": "Interior",
+      "description": "Master-level interior finishing, flooring, and decorative structural work.",
+      "longDescription": "The final stage of any build is where the quality truly shows. Our interior teams focus on perfection—from high-gloss flooring and marble work to precision lighting and acoustic wall treatments.",
+      "thumbnail": "/assets/projects/IMG-20260407-WA0370.jpg",
+      "images": [
+        "/assets/projects/IMG-20260407-WA0370.jpg",
+        "/assets/projects/IMG-20260407-WA0371.jpg",
+        "/assets/projects/IMG-20260407-WA0372.jpg",
+        "/assets/projects/IMG-20260407-WA0373.jpg",
+        "/assets/projects/IMG-20260407-WA0374.jpg"
+      ]
+    }
+  ]
+}
