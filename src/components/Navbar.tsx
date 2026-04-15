@@ -1,6 +1,5 @@
-import React from 'react';
 import { motion } from 'framer-motion';
-import { HardHat, LayoutDashboard } from 'lucide-react';
+import { HardHat } from 'lucide-react';
 
 const Navbar = () => {
   return (

@@ -1,6 +1,5 @@
-import React from 'react';
 import { motion } from 'framer-motion';
-import { ChevronRight, ShieldCheck, Clock, Award } from 'lucide-react';
+import { ChevronRight, ShieldCheck, Clock, LayoutDashboard } from 'lucide-react';
 
 const Hero = () => {
   return (
